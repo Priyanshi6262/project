@@ -1,0 +1,48 @@
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+
+.partner-marquee {
+  display: flex;
+  gap: 4rem;
+  width: max-content;
+  animation: marquee 20s linear infinite;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #6b7280;
+  margin: auto;
+}
+
+
+.service-card {
+  background-color: #f3f4f6;
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+
+.review-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.stars {
+  color: #facc15;
+  margin-bottom: 0.5rem;
+}
